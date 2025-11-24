@@ -1,0 +1,11 @@
+{
+	"id": "anchorage",
+	"name": "Anchorage",
+	"version": "0.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Visualizes a note's block/anchor backlinks by coalescing them into a widget nearby the link location.",
+	"author": "Garrett Swann",
+	"authorUrl": "https://github.com/garrett-is-a-swann/obsidian-anchorage",
+	"fundingUrl": "TBD",
+	"isDesktopOnly": false
+}
